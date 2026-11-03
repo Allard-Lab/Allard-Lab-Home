@@ -1,0 +1,43 @@
+name: transcriptomes
+channels:
+  - defaults
+  - conda-forge
+  - bioconda
+dependencies:
+  - mamba
+  - trim-galore
+  - trinity
+  - fastqc
+  - multiqc
+  - star
+  - kallisto
+  - parallel
+  - gffread
+  - kraken2
+  - busco=6.1.0
+  - transdecoder
+  - salmon
+  - trinotate
+  - bowtie2
+  - diamond=2.2.8
+  - krakentools
+  - cd-hit
+  - seqkit
+  - bioawk
+  - gmap
+  - minimap2
+  - samtools
+  - corset
+  - bowtie
+  - seaborn
+  - seqtk
+  - agat
+  - stringtie
+  - gffcompare
+  - ucsc-gtftogenepred
+  - ucsc-genepredtobed
+  - rseqc
+  - bbmap
+  - bedtools
+  - sortmerna
+  - subread
